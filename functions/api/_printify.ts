@@ -47,7 +47,9 @@ export const DEFAULT_PRINTIFY_SHOP_ID = "27973036";
 
 // Site product id -> Printify product id (all AS Colour 5080, saved as drafts in Printify).
 export const PRINTIFY_PRODUCT_MAP: Record<string, string> = {
-  "4": "6a34d07385a983abad0aae16", // IT IS WRITTEN
+  // IT IS WRITTEN: the API copy of 2026-12-10 (same artwork and placement as the product
+  // built in Printify's editor, 6a34d07385a983abad0aae16, which the API cannot change).
+  "4": "6b1b6a9939cdefc2b60fcb7c",
   "2": "6abf196a5ec0de4bce034cdf", // COMFORT KILLS POTENTIAL
   "3": "6abf2a8acc81509a510182e6", // HIS PAIN, OUR GAIN
   "1": "6abf19a593d6f324e805d55d", // LIVE BY FAITH, NOT BY SIGHT

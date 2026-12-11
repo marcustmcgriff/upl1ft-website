@@ -46,17 +46,17 @@
 ### IT IS WRITTEN — $60.00 (available)
 - **Tags:** Bestseller, Featured
 - **Blank:** Heavy Oversized Tee | AS Colour 5080
-- **Colors:** Pine Green, Black
+- **Colors:** Pine Green, Black, Navy
 - **Print Placements:** Front (left chest), Back
 - **Description:** Heavyweight oversized tee — boxy, structured fit. Blackletter "it is written" on the left chest, the archangel Michael across the back. Premium direct-to-garment print on AS Colour 5080. Free shipping.
 - **Story:** "It is written: Man shall not live on bread alone, but on every word that comes from the mouth of God." — Matthew 4:4. When temptation came, Jesus answered with Scripture. The Word is your weapon. Carry it boldly.
 - **Sizes:** S, M, L, XL, 2XL, 3XL
-- **Images:** /images/products/it-is-written/ (pine-* and black-*: back, front, person, pback, pclose)
+- **Images:** /images/products/it-is-written/ (pine-*, black-* and navy-*: back, front, person, pback, pclose)
 
 ### COMFORT KILLS POTENTIAL — $60.00 (available)
 - **Tags:** Featured
 - **Blank:** Heavy Oversized Tee | AS Colour 5080
-- **Colors:** Pine Green, Black
+- **Colors:** Pine Green, Black, Navy
 - **Print Placements:** Front, Back
 - **Description:** Heavyweight oversized tee on AS Colour 5080. Crossed-out DISTRACTION on the front, COMFORT KILLS POTENTIAL across the back. Comfort is the enemy of greatness.
 - **Story:** "No discipline seems pleasant at the time, but painful. Later on, however, it produces a harvest of righteousness and peace for those who have been trained by it." — Hebrews 12:11. Comfort is the quiet killer of purpose. Step out of ease and into your calling.
@@ -66,7 +66,7 @@
 ### HIS PAIN, OUR GAIN — $60.00 (available)
 - **Tags:** Featured
 - **Blank:** Heavy Oversized Tee | AS Colour 5080
-- **Colors:** Pine Green, Black
+- **Colors:** Pine Green, Black, Navy
 - **Print Placements:** Front (left chest), Back (upper back)
 - **Description:** Heavyweight oversized tee on AS Colour 5080. UPL1FT mark on the left chest, crown of thorns across the upper back. A tribute to the sacrifice that set us free.
 - **Story:** "But he was pierced for our transgressions, he was crushed for our iniquities; the punishment that brought us peace was on him, and by his wounds we are healed." — Isaiah 53:5. His suffering was not in vain. Every wound carried purpose. Wear this truth.
@@ -76,7 +76,7 @@
 ### LIVE BY FAITH, NOT BY SIGHT — $60.00 (available)
 - **Tags:** Featured
 - **Blank:** Heavy Oversized Tee | AS Colour 5080
-- **Colors:** Pine Green, Black
+- **Colors:** Pine Green, Black, Navy
 - **Print Placements:** Front
 - **Description:** Heavyweight oversized tee on AS Colour 5080 with a front cross print. Walk by faith, not by what you see.
 - **Story:** "For we walk by faith, not by sight." — 2 Corinthians 5:7. The world shows you one thing. Faith reveals another. This tee is a declaration—you move by conviction, not by circumstance.
@@ -114,7 +114,7 @@
 
 ## Full Product Catalog
 
-All products are AS Colour 5080 heavy oversized tees (boxy fit, dropped shoulders, 100% carded cotton, 8.2 oz / 280 gsm) with a direct-to-garment print, in Pine Green and Black. Sizes: S, M, L, XL, 2XL, 3XL. Free US shipping.
+All products are AS Colour 5080 heavy oversized tees (boxy fit, dropped shoulders, 100% carded cotton, 8.2 oz / 280 gsm) with a direct-to-garment print, in Pine Green, Black and Navy (Navy added 10 Dec 2026). Sizes: S, M, L, XL, 2XL, 3XL. Free US shipping.
 
 ### Tees
 

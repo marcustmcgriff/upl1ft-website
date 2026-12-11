@@ -32,7 +32,7 @@ test.afterEach(() => {
 });
 
 const product = {
-  id: "6a34d07385a983abad0aae16",
+  id: "6b1b6a9939cdefc2b60fcb7c",
   title: "IT IS WRITTEN",
   variants: [
     { id: 103451, title: "XL / Pine Green", is_enabled: true, is_available: true },
@@ -59,7 +59,7 @@ test("lookupVariant says why a variant cannot be ordered", () => {
 });
 
 test("ids are matched as own properties only", () => {
-  assert.equal(P.printifyProductId("4"), "6a34d07385a983abad0aae16");
+  assert.equal(P.printifyProductId("4"), "6b1b6a9939cdefc2b60fcb7c");
   assert.equal(P.printifyProductId("constructor"), null);
   assert.equal(P.printifyProductId("__proto__"), null);
   assert.equal(P.printifyProductId(4), null);
@@ -76,7 +76,7 @@ test("resolveLineItems separates sold out from could-not-ask", async () => {
     { productId: "constructor", size: "M", color: "Black", quantity: 1 },
   ]);
   assert.equal(calls.length, 1, "one product fetch per product");
-  assert.deepEqual(ok.lineItems, [{ product_id: "6a34d07385a983abad0aae16", variant_id: 103451, quantity: 2 }]);
+  assert.deepEqual(ok.lineItems, [{ product_id: "6b1b6a9939cdefc2b60fcb7c", variant_id: 103451, quantity: 2 }]);
   assert.deepEqual(ok.unavailable.map((u) => u.reason), ["out_of_stock", "unknown_product"]);
   assert.equal(ok.unknown.length, 0);
 
@@ -96,11 +96,11 @@ test("resolveLineItems separates sold out from could-not-ask", async () => {
 
 test("a read is tried a second time unless the caller is in a hurry", async () => {
   let calls = script([{ status: 503, body: {} }, { status: 200, body: product }]);
-  assert.equal((await P.getProduct(env, "6a34d07385a983abad0aae16")).ok, true);
+  assert.equal((await P.getProduct(env, "6b1b6a9939cdefc2b60fcb7c")).ok, true);
   assert.equal(calls.length, 2);
 
   calls = script([{ status: 503, body: {} }]);
-  const hurried = await P.getProduct(env, "6a34d07385a983abad0aae16", { timeoutMs: 4000, retry: false });
+  const hurried = await P.getProduct(env, "6b1b6a9939cdefc2b60fcb7c", { timeoutMs: 4000, retry: false });
   assert.equal(hurried.ok, false);
   assert.equal(hurried.transient, true);
   assert.equal(calls.length, 1);

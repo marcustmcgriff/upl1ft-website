@@ -17,7 +17,7 @@ export interface CatalogProduct {
 }
 
 const SIZES = ["S", "M", "L", "XL", "2XL", "3XL"];
-const COLORS = ["Pine Green", "Black"];
+const COLORS = ["Pine Green", "Black", "Navy"];
 
 // Browsers keep product photos for hours. The version in the address makes them fetch
 // new photos at once: raise it whenever the files under public/images/products change,
@@ -32,6 +32,7 @@ function colorImages(folder: string, view: string): Record<string, string> {
   return {
     "Pine Green": photo(`${folder}/pine-${view}.jpg`),
     Black: photo(`${folder}/black-${view}.jpg`),
+    Navy: photo(`${folder}/navy-${view}.jpg`),
   };
 }
 
